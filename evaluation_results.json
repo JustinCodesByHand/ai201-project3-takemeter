@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 0.8,
+  "finetuned_accuracy": 0.2857,
+  "improvement": -0.5143,
+  "test_set_size": 35,
+  "label_map": {
+    "Substantive Geopolitical Insight": 0,
+    "Partisan / Nationalistic Cheerleading": 1,
+    "Toxic / Hateful Rhetoric": 2,
+    "Neutral News / Updates": 3
+  },
+  "model": "distilbert-base-uncased"
+}
